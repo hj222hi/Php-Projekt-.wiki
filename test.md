@@ -5,20 +5,32 @@ Hampus Jarleborn - HJ222HI
 ## Säkerhetsproblem
 
   ## SQL Injections
+
   ##### Beskrivning
-    SQL injections är när använadren skickar in egna SQL sataser för att komma åt eller förstöra information på sida. Det krävs dock att sidan använder en databas, för annars finns det inget att skicka förfrågningar till. 
+    SQL injections är när använadren skickar in egna SQL sataser för att komma åt eller förstöra information på sida. Det krävs dock att sidan använder en databas, för annars finns det inget att skicka förfrågningar till.
+
   ##### Följder
+
   ### I Labby Mezzage
+
   ##### Problem
+
   ##### Förslag på lösning
 
 
+
   ## XSS (Cross site scripting)
+
   ##### Beskrivning
+
   ##### Orsak
+
   ##### Förebyggande åtgärder
+
   ### I Labby Mezzage
+
   ##### Problem
+
   ##### Förslag på lösning
 
 ## Prestandaproblem
